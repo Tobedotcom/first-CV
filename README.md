@@ -1,3 +1,4 @@
 ##Live project
 
-Project URL: https://github.com/Tobedotcom/first-CV
+
+https://roadmap.sh/projects/single-page-cv
